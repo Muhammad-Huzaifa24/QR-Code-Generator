@@ -1,0 +1,6 @@
+{
+  "name": "QR Code Generator",
+  "description": "Generate, customize, and download QR codes for URLs, Wi-Fi, contacts, locations, emails, and events with custom colors, logos, and formats.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
